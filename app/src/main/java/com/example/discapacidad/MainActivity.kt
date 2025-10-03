@@ -1,5 +1,6 @@
 package com.example.discapacidad
 
+import EscribirScreen
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -50,6 +51,15 @@ fun AccessibilityApp() {
         }
         composable("main") {
             MainScreen()
+        }
+        composable("home") {
+            HomeMenuScreen(navController)
+        }
+        composable("escribir") {
+            EscribirScreen(navController)
+        }
+        composable("hablar") {
+            HablarScreen(navController)
         }
     }
 }
